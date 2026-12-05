@@ -15,8 +15,16 @@
 print("Witamy ma zajeciach z PY DEV w pazdzierniku 2026")
 print("Moj program sprawdza czy jestes pelnoletni")
 
-# v 1.0 aplikacji
-age = input("Podaj wiek:")
+# v 1.1 aplikacji
+# - wybor kraju
+# - plci
+# - opakowanie - butelka lub puszka zwrotne/niezwrotne
+# - mozwliwosc zakupu drinka
+# - naprawic bugi
+age = input("Podaj wiek: ")
+sex = input("Podaj plec: ")
+container = input("Podaj opakowanie: ")
+
 if age.isdigit() != False:
     age = int(age)
     if age >= 18:
